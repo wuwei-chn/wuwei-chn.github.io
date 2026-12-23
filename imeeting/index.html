@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iMeeting · 会议文件审议系统 · 官方下载</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="iMeeting 会议文件审议系统：会前文件自动整理、会中大屏审议与录音转写、会后任务台账一站完成。Windows / macOS 正式安装包，安装即用，数据全在本地。">
+<style>
+  :root{
+    --ink:#1A2233; --sub:#5B6779; --muted:#8A94A6;
+    --bg:#F7F9FC; --card:#FFFFFF; --line:#E3E9F3;
+    --blue:#4F8CFF; --cyan:#22D3EE; --violet:#8B5CF6; --coral:#EF6B5B; --green:#22C55E;
+    --grad:linear-gradient(135deg,#4F8CFF 0%,#22D3EE 100%);
+  }
+  *{margin:0; padding:0; box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1120px; margin:0 auto; padding:0 28px}
+  section{padding:88px 0}
+  h2{font-size:32px; line-height:1.35; letter-spacing:.5px; margin-bottom:14px}
+  .lead{color:var(--sub); font-size:17px; max-width:720px}
+  .eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; letter-spacing:2px;
+    color:var(--blue); background:#EAF1FF; border-radius:999px; padding:6px 16px; margin-bottom:18px}
+  .grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+
+  /* ---- 顶栏 ---- */
+  header{position:sticky; top:0; z-index:50; background:rgba(247,249,252,.86); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line)}
+  .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+  .brand{display:flex; align-items:center; gap:11px; font-weight:800; font-size:17px}
+  .brand .logo{width:34px; height:34px; border-radius:9px; background:var(--grad); display:flex;
+    align-items:center; justify-content:center; color:#fff}
+  .nav nav{display:flex; gap:26px; font-size:14.5px}
+  .nav nav a{color:var(--sub); text-decoration:none; font-weight:600}
+  .nav nav a:hover{color:var(--blue)}
+  .btn{display:inline-flex; align-items:center; gap:9px; border:0; border-radius:12px; cursor:pointer;
+    font-size:15.5px; font-weight:700; padding:13px 26px; text-decoration:none; transition:.18s}
+  .btn-primary{background:var(--grad); color:#fff; box-shadow:0 10px 26px rgba(79,140,255,.32)}
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 16px 34px rgba(79,140,255,.4)}
+  .btn-ghost{background:#fff; color:var(--ink); border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--blue); color:var(--blue)}
+  .btn-sm{padding:9px 18px; font-size:14px; border-radius:10px}
+
+  /* ---- Hero ---- */
+  .hero{padding:96px 0 84px; position:relative; overflow:hidden}
+  .hero::before{content:""; position:absolute; inset:-200px 40% 55% -240px; border-radius:50%;
+    background:radial-gradient(circle,rgba(34,211,238,.16),transparent 65%)}
+  .hero::after{content:""; position:absolute; inset:44% -260px -260px 52%; border-radius:50%;
+    background:radial-gradient(circle,rgba(139,92,246,.13),transparent 65%)}
+  .hero .wrap{position:relative}
+  .hero h1{font-size:52px; line-height:1.22; letter-spacing:1.5px; margin:22px 0 20px}
+  .hero .lead{font-size:19px; max-width:640px}
+  .hero-cta{display:flex; gap:16px; margin:38px 0 16px; flex-wrap:wrap}
+  .hero-note{font-size:13.5px; color:var(--muted)}
+  .hero-note b{color:var(--sub)}
+  .hero-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:56px}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px}
+  .stat .n{font-size:30px; font-weight:800; letter-spacing:.5px}
+  .stat .t{color:var(--sub); font-size:14px; margin-top:2px}
+
+  /* ---- 痛点 ---- */
+  .pains{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:44px}
+  .pain{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:30px 28px}
+  .pain .ic{width:46px; height:46px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+    color:#fff; margin-bottom:16px}
+  .pain h3{font-size:18px; margin-bottom:8px}
+  .pain p{color:var(--sub); font-size:14.5px}
+
+  /* ---- 流程 ---- */
+  .flow{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:44px}
+  .step{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden}
+  .step .shot{aspect-ratio:16/10; overflow:hidden; background:#EEF2F9}
+  .step .shot img{width:100%; height:100%; object-fit:cover; object-position:top center}
+  .step .body{padding:22px 24px 26px}
+  .step .tag{display:inline-block; font-size:12.5px; font-weight:800; letter-spacing:2px; padding:4px 12px;
+    border-radius:999px; margin-bottom:10px}
+  .step h3{font-size:18.5px; margin-bottom:8px}
+  .step p{color:var(--sub); font-size:14.5px}
+
+  /* ---- 功能 ---- */
+  .feats{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:44px}
+  .feat{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px}
+  .feat .ic{width:44px; height:44px; border-radius:11px; display:flex; align-items:center; justify-content:center;
+    margin-bottom:15px}
+  .feat h3{font-size:17px; margin-bottom:7px}
+  .feat p{color:var(--sub); font-size:14px}
+
+  /* ---- 截图走查 ---- */
+  .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:44px}
+  .gitem{border-radius:14px; overflow:hidden; border:1px solid var(--line); background:var(--card); cursor:zoom-in}
+  .gitem img{width:100%; display:block; aspect-ratio:16/10; object-fit:cover; object-position:top center}
+  .gitem figcaption{padding:11px 14px; font-size:13px; color:var(--sub); font-weight:600}
+
+  /* ---- 下载 ---- */
+  .dl{background:linear-gradient(160deg,#141B2D 0%,#1F2B47 62%,#25334F 100%); border-radius:26px;
+    padding:64px 56px; color:#fff; display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center}
+  .dl h2{color:#fff}
+  .dl .lead{color:#C4CDDC}
+  .dl-cards{display:grid; gap:16px}
+  .dl-card{display:flex; align-items:center; gap:18px; background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:20px 22px; text-decoration:none;
+    color:#fff; transition:.18s}
+  .dl-card:hover{background:rgba(255,255,255,.13); transform:translateY(-2px)}
+  .dl-card .ic{width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,.12);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0}
+  .dl-card .t{font-size:17px; font-weight:800}
+  .dl-card .s{font-size:13px; color:#9FB0C6}
+  .dl-card .go{margin-left:auto; opacity:.7}
+
+  /* ---- 使用说明 ---- */
+  .guide{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:44px}
+  .gcard{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:30px 30px 26px}
+  .gcard h3{font-size:19px; display:flex; align-items:center; gap:10px; margin-bottom:18px}
+  .gcard ol{padding-left:20px}
+  .gcard li{margin:9px 0; color:var(--sub); font-size:14.5px}
+  .gcard li b{color:var(--ink)}
+  code{background:#EEF2F9; border-radius:6px; padding:2px 8px; font-size:13px;
+    font-family:"SF Mono",Menlo,Consolas,monospace; color:#33415E}
+
+  /* ---- FAQ ---- */
+  .faq{margin-top:40px; display:grid; gap:14px}
+  .q{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 26px}
+  .q h3{font-size:16px; margin-bottom:6px}
+  .q p{color:var(--sub); font-size:14.5px}
+
+  /* ---- 页脚 ---- */
+  footer{border-top:1px solid var(--line); padding:40px 0 52px; color:var(--muted); font-size:13.5px}
+  .foot{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:center}
+
+  .lightbox{position:fixed; inset:0; background:rgba(10,16,28,.82); z-index:200; display:none;
+    align-items:center; justify-content:center; padding:4vh 4vw; cursor:zoom-out}
+  .lightbox img{max-width:100%; max-height:92vh; border-radius:10px}
+
+  @media (max-width:900px){
+    .hero h1{font-size:36px}
+    .hero-grid,.pains,.flow,.feats,.gallery{grid-template-columns:1fr 1fr}
+    .dl{grid-template-columns:1fr; padding:42px 30px}
+    .guide{grid-template-columns:1fr}
+    .nav nav{display:none}
+    section{padding:64px 0}
+  }
+  @media (max-width:600px){
+    .hero-grid,.pains,.flow,.feats,.gallery{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <img src="assets/favicon.png" alt="iMeeting" style="width:38px; height:38px; border-radius:10px">
+      iMeeting <span style="font-size:12px; color:var(--muted); font-weight:600">会议文件审议系统</span>
+    </div>
+    <nav>
+      <a href="#pain">为什么需要</a>
+      <a href="#flow">怎么用</a>
+      <a href="#features">功能</a>
+      <a href="#download">下载</a>
+      <a href="#guide">使用说明</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#download">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+      免费下载
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg>
+      本地部署 · 数据不出电脑
+    </span>
+    <h1>开会这件事，<br><span class="grad-text">会前会中会后</span>一站管完</h1>
+    <p class="lead">会议文件自动整理归档，会中大屏逐份审议、全程录音转文字，会后一键出修改意见单和任务台账。装在自己电脑上，数据不上传任何服务器。</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#download">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        下载 Windows 版
+      </a>
+      <a class="btn btn-ghost" href="#download">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        下载 macOS 版
+      </a>
+    </div>
+    <p class="hero-note">v2.1 · 全新品牌 <b>iMeeting</b> + 正式安装包 · <strong>安装即用</strong>（内置运行环境与文档转换引擎，Windows / macOS 双平台）</p>
+
+    <div class="hero-grid">
+      <div class="stat"><div class="n grad-text">自动归类</div><div class="t">类别 / 归属人 / 部门从文件名识别，编号命名一键完成</div></div>
+      <div class="stat"><div class="n grad-text">录音零丢失</div><div class="t">边录边存、实时对账、断流自动续录，录没录上屏幕说了算</div></div>
+      <div class="stat"><div class="n grad-text">全本地</div><div class="t">数据、录音、文档全部在自己电脑，不经过第三方</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 痛点 ================= -->
+<section id="pain">
+  <div class="wrap">
+    <span class="eyebrow">WHY · 为什么需要</span>
+    <h2>开会的乱，都乱在这三处</h2>
+    <p class="lead">文件来回改、会上找文件、会后补纪要——每个环节都在重复消耗人。</p>
+    <div class="pains">
+      <div class="pain">
+        <div class="ic" style="background:linear-gradient(135deg,#4F8CFF,#22D3EE)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+        </div>
+        <h3>会前 · 逐份整理</h3>
+        <p>十几份文件收上来，格式五花八门，要统一编号、核对归属、反复改名、拼议程——半天时间就没了。</p>
+      </div>
+      <div class="pain">
+        <div class="ic" style="background:linear-gradient(135deg,#8B5CF6,#B08A7E)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <h3>会中 · 手忙脚乱</h3>
+        <p>翻文件、找批注、记结论、盯录音，投屏上一堆窗口切来切去，讨论节奏全被操作打断。</p>
+      </div>
+      <div class="pain">
+        <div class="ic" style="background:linear-gradient(135deg,#EF6B5B,#F59E0B)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h3>会后 · 全部重来</h3>
+        <p>谁的文件要改、改什么、谁负责、什么时候交——录音要重听、纪要要重写、台账要重录，全是重活。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 流程 ================= -->
+<section id="flow" style="background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">HOW · 三步走</span>
+    <h2>会前 · 会中 · 会后，一条线走完</h2>
+    <p class="lead">不是功能堆砌，是把开会这件事按时间顺序整个接管。</p>
+    <div class="flow">
+      <div class="step">
+        <div class="shot" style="background:linear-gradient(135deg,#EAF1FF,#DCE9FF); display:flex; align-items:center; justify-content:center">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#2E6BE6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="M2 13l5-5 4 4"/><path d="M13 13l3-3 4 4"/></svg>
+        </div>
+        <div class="body">
+          <span class="tag" style="background:#EAF1FF; color:#2E6BE6">STEP 1 · 会前</span>
+          <h3>文件扔进来就行</h3>
+          <p>拖进 Word / PDF / 图片，自动识别类别、归属人、归属部门，自动编号命名（如「总结1：常文婷-10月工作总结」），议程清单实时成形，点开即投屏；点「AI 分析」自动备好每份文件的要点报告与朗读。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="shot" style="background:linear-gradient(135deg,#F3EEFF,#E7DEFF); display:flex; align-items:center; justify-content:center">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#6D3FE0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 8h10"/><path d="M7 12h6"/></svg>
+        </div>
+        <div class="body">
+          <span class="tag" style="background:#F3EEFF; color:#6D3FE0">STEP 2 · 会中</span>
+          <h3>大屏逐份过，全程有记录</h3>
+          <p>逐份全屏审议，原文 / AI 分析随时切换，原文与分析都能朗读；批注锚定在页面上，一键标结论（通过 / 修改后通过 / 不通过）；全程录音自动转文字稿，休息一键屏保。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="shot" style="background:linear-gradient(135deg,#FDEEEC,#FBDDD8); display:flex; align-items:center; justify-content:center">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C24A3B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div class="body">
+          <span class="tag" style="background:#FDEEEC; color:#C24A3B">STEP 3 · 会后</span>
+          <h3>意见单、任务清单直接导出</h3>
+          <p>结论即归位：要改的自动进「修改中」。修改意见单 Word、会后任务清单 Word、任务台账 CSV、AI 分析报告 Word 一键导出，待办从转写稿一键转台账。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 功能 ================= -->
+<section id="features">
+  <div class="wrap">
+    <span class="eyebrow">FEATURES · 核心能力</span>
+    <h2>把"可靠"做进每个细节</h2>
+    <p class="lead">尤其录音——会议录音只有一次机会，这套系统把它做成了"数据级可证"。</p>
+    <div class="feats">
+      <div class="feat">
+        <div class="ic" style="background:#EAF1FF; color:#2E6BE6">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
+        </div>
+        <h3>智能整理</h3>
+        <p>会议类型（通用/立项会/办公会/评审会）决定文件类别与分析维度；类别、归属人、归属部门从标题自动识别，命名编号、议程分组全自动。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#FDEEEC; color:#C24A3B">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+        </div>
+        <h3>录音级可靠</h3>
+        <p>音频线程采集不丢帧，数据边录边存、20 秒对账一次，屏幕实时显示"已存"时长；断流自动续录，停止自动核账。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#F3EEFF; color:#6D3FE0">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h7"/></svg>
+        </div>
+        <h3>转写与待办</h3>
+        <p>录音一键转文字稿（含说话人区分、摘要、要点待办），待办一键转任务台账，文字稿可预览、可编辑。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#EAF7EF; color:#1D8A4B">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+        </div>
+        <h3>大屏审议</h3>
+        <p>投屏电视逐份全屏翻页，批注拖动锚定、就地编辑，局部刷新不打断录音，休息一键屏保待机。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#E7F7EF; color:#0E9F6E">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.6-.9 2.6-1.7 3.4-.6.6-.8 1.1-.8 2.1V13a2 2 0 0 1-2 2h-.9"/><path d="M12 2a4 4 0 0 0-4 4c0 1.6.9 2.6 1.7 3.4.6.6.8 1.1.8 2.1V13a2 2 0 0 0 2 2h.9"/><path d="M9 18h6"/><path d="M10 22h4"/><circle cx="12" cy="17" r="1"/></svg>
+        </div>
+        <h3>AI 文件分析</h3>
+        <p>每份文件按会议类型维度自动出分析短报告，要点带原文出处不杜撰；会前点一下自动备好，会议模式直接看，可导出 .docx。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#FFF4E5; color:#D97706">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>
+        </div>
+        <h3>AI 朗读</h3>
+        <p>原文与分析报告都能朗读，分析完成自动预热、即点即听；分段缓存不重复合成，进度可拖动，会前会后反复听都免费。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#FFF6E5; color:#B45309">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        </div>
+        <h3>一键导出</h3>
+        <p>修改意见单（Word）、会后任务清单（Word）、任务台账（CSV）、AI 分析报告（Word）一键生成，格式标准，落款齐全。</p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:#EAF1FF; color:#2E6BE6">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h3>数据全本地</h3>
+        <p>系统装在自己电脑上，文档、录音、转写全部存在本地文件夹，随时可拷走备份；联网的只有语音转写和 AI 分析/朗读（仅发送必要内容）。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= v2.1 升级亮点 ================= -->
+<section id="whatsnew">
+  <div class="wrap">
+    <span class="eyebrow">WHAT'S NEW · v2.1 升级亮点</span>
+    <h2>iMeeting v2.1：正式安装包来了</h2>
+    <p class="lead">从"解压能用"到"装上就是个软件"——本次升级把品牌、安装、稳定性一次做齐。</p>
+    <div class="feats">
+      <div class="feat"><h3>全新品牌 iMeeting</h3><p>新 logo、新图标、品牌化客户端窗口，正式对外的产品面貌。</p></div>
+      <div class="feat"><h3>双平台正式安装包</h3><p>Windows Setup.exe（桌面 / 开始菜单图标、可卸载、免管理员）；macOS dmg 拖入"应用程序"即装。</p></div>
+      <div class="feat"><h3>真·客户端体验</h3><p>双击图标即用，工作台与会议模式各自独立窗口；窗口关闭可随时再开，不闪退不掉线。</p></div>
+      <div class="feat"><h3>启动零等待</h3><p>文档转换引擎出厂内置，安装时一次就绪，点开图标 3-5 秒进入工作台。</p></div>
+      <div class="feat"><h3>品牌与配置自定义</h3><p>上传 logo 自动整体替换品牌区（支持任意比例）；管理员发放配置文件，导入即启用全部 AI 能力。</p></div>
+      <div class="feat"><h3>稳定性强化</h3><p>本地服务守护自愈、启动自检、异常日志自诊断，出了问题一眼定位。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 下载 ================= -->
+<section id="download">
+  <div class="wrap">
+    <div class="dl">
+      <div>
+        <span class="eyebrow" style="background:rgba(79,140,255,.16); color:#8FB6FF">DOWNLOAD · 免费下载</span>
+        <h2>下载即用，<br>不用装任何环境</h2>
+        <p class="lead">运行环境、文档转换引擎全部内置。解压后双击启动即可开会，数据就在解压目录里。</p>
+        <p style="color:#9FB0C6; font-size:13.5px; margin-top:18px">系统要求：Windows 10/11（64 位）或 macOS 12 及以上 · 建议 8GB 内存 · 首次安装后双击桌面 / 启动台图标，即刻开用</p>
+      </div>
+      <div class="dl-cards">
+        <a class="dl-card" referrerpolicy="no-referrer" href="#" id="dlWin">
+          <span class="ic">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M9 9v11"/></svg>
+          </span>
+          <span>
+            <span class="t">Windows 安装版（Setup.exe）</span><br>
+            <span class="s">v2.1 · EXE 约 350MB · 双击安装，桌面图标即用</span>
+          </span>
+          <span class="go">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          </span>
+        </a>
+        <a class="dl-card" referrerpolicy="no-referrer" href="#" id="dlMac">
+          <span class="ic">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06z"/><path d="M10 2c1 .5 2 2 2 5"/></svg>
+          </span>
+          <span>
+            <span class="t">macOS 安装版（dmg）</span><br>
+            <span class="s">v2.1 · DMG 约 452MB · 拖入「应用程序」即用 · 芯片通吃</span>
+          </span>
+          <span class="go">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 使用说明 ================= -->
+<section id="guide" style="background:#fff; border-top:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">GUIDE · 使用说明</span>
+    <h2>三分钟上手</h2>
+    <p class="lead">下载安装包，双击安装。以下是全部操作。</p>
+    <div class="guide">
+      <div class="gcard">
+        <h3>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2E6BE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M9 9v11"/></svg>
+          Windows
+        </h3>
+        <ol>
+          <li>下载 <code>Setup.exe</code>，双击运行（免管理员权限，装到用户目录）</li>
+          <li>安装完成后，双击<b>桌面 / 开始菜单的「iMeeting」图标</b></li>
+          <li>首次使用按窗口引导完成配置（拿到管理员发的配置文件可<b>一键导入</b>）</li>
+          <li>如系统防火墙询问，选择<b>允许</b>（系统只在本机回路运行，不对外网开放）</li>
+        </ol>
+      </div>
+      <div class="gcard">
+        <h3>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#6D3FE0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06z"/><path d="M10 2c1 .5 2 2 2 5"/></svg>
+          macOS
+        </h3>
+        <ol>
+          <li>下载 <code>.dmg</code>，双击打开</li>
+          <li>把 <b>iMeeting</b> 图标拖进「应用程序」</li>
+          <li>在启动台 / 应用程序点击 <b>iMeeting</b>（首次若提示"无法验证开发者"，<b>右键 → 打开</b>）</li>
+          <li>录音需授权麦克风——弹出询问时选<b>允许</b></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="faq">
+      <div class="q"><h3>数据存在哪里？</h3><p>全部在安装目录的 <code>app/data</code> 文件夹里：会议文件、录音、转写稿、导出文档都按会议归档。整份拷走就是完整备份。</p></div>
+      <div class="q"><h3>录音转文字要联网吗？</h3><p>要。转写使用通义听悟（音频处理完即从云端删除），AI 分析与朗读使用通义千问（仅发送处理所需内容）；除这些外，系统全部功能离线可用。录音仅用于转写处理，转写完成即从云端删除，不用于任何其他用途。</p></div>
+      <div class="q"><h3>会议录音会不会丢？</h3><p>录音边录边写入文件，界面实时显示"已存"时长并每 20 秒对账；麦克风断开、设备切换都会自动续录并提示。停止时自动核对时长，异常会明确告知。</p></div>
+      <div class="q"><h3>可以多人同时用吗？</h3><p>当前版本是"一人一机"的单机系统，各人数据互相独立。多人共享的局域网版本可按需另行部署。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 iMeeting 会议文件审议系统 v2.1 · 出品：天使智汇（北京）科技有限公司</div>
+    <div>本地部署 · 数据不出电脑 · 仅语音转写与 AI 处理使用云服务（仅发送必要内容）</div>
+  </div>
+</footer>
+
+</body>
+</html>

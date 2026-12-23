@@ -21,7 +21,8 @@
 - **[目光落在目光上]**: 正在制作中的新书预览。
 
 ### 💻 开发项目
-- **[iMeeting 会议文件审议系统](https://meeting-system.pages.dev/)**: 会前文件、会中审议、会后台账一站完成，双平台安装包。
+- **[卓易包 APK Builder](https://wuwei-chn.github.io/zhuoyibao/)**: 网页一键打包成 APK 的在线打包平台（演示页）。
+- **[iMeeting 会议文件审议系统](https://wuwei-chn.github.io/imeeting/)**: 会前文件、会中审议、会后台账一站完成，双平台安装包。
 - **[Claudio FM](https://gitee.com/wuwei_chn/MimoFM)**: AI 私人电台。
 - **[Outfity]**: 每日时尚穿搭助手。
 - **[专业八字命理]**: 基于传统文化的八字算命工具。
