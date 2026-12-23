@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#221a38"/><stop offset="1" stop-color="#171226"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.25" r="0.7">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.7">
+      <stop offset="0" stop-color="#ff7b6b" stop-opacity="0.18"/><stop offset="1" stop-color="#ff7b6b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#glow1)"/>
+  <rect width="800" height="480" fill="url(#glow2)"/>
+  <g font-family="Songti SC, serif" font-weight="600">
+    <text x="400" y="250" font-size="76" fill="#ffd166" text-anchor="middle">诗</text>
+    <text x="205" y="150" font-size="52" fill="#ffb454" text-anchor="middle">晒太阳</text>
+    <text x="590" y="160" font-size="46" fill="#ff7b6b" text-anchor="middle">羊肉泡馍</text>
+    <text x="180" y="285" font-size="42" fill="#a78bfa" text-anchor="middle">不敢苟同</text>
+    <text x="615" y="295" font-size="40" fill="#4ecdc4" text-anchor="middle">宜昌</text>
+    <text x="395" y="120" font-size="38" fill="#f472b6" text-anchor="middle">杜甫</text>
+    <text x="385" y="360" font-size="38" fill="#7fd8ff" text-anchor="middle">当时明月在</text>
+    <text x="130" y="385" font-size="30" fill="#9ae6b4" text-anchor="middle">往前走</text>
+    <text x="645" y="395" font-size="28" fill="#ffd166" text-anchor="middle">山竹</text>
+    <text x="620" y="225" font-size="30" fill="#a78bfa" text-anchor="middle">无主情话</text>
+    <text x="165" y="215" font-size="26" fill="#4ecdc4" text-anchor="middle">浴室沉思</text>
+    <text x="300" y="415" font-size="24" fill="#f472b6" text-anchor="middle">农民的孩子</text>
+    <text x="505" y="418" font-size="22" fill="#7fd8ff" text-anchor="middle">樟木垒村</text>
+    <text x="300" y="315" font-size="26" fill="#ffb454" text-anchor="middle">当爹的瞬间</text>
+    <text x="512" y="325" font-size="22" fill="#9ae6b4" text-anchor="middle">寡酒难饮</text>
+    <text x="278" y="88" font-size="22" fill="#4ecdc4" text-anchor="middle">此刻的天空</text>
+    <text x="528" y="92" font-size="20" fill="#9ae6b4" text-anchor="middle">发呆</text>
+    <text x="95" y="115" font-size="20" fill="#f472b6" text-anchor="middle">雨</text>
+    <text x="700" y="135" font-size="18" fill="#ffd166" text-anchor="middle">西安</text>
+    <text x="88" y="325" font-size="18" fill="#7fd8ff" text-anchor="middle">生日</text>
+  </g>
+  <text x="400" y="458" font-family="Helvetica, sans-serif" font-size="16" fill="#b9aecd" text-anchor="middle" letter-spacing="6">2026 KEYWORDS</text>
+</svg>
