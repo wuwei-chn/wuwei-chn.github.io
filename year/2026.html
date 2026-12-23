@@ -27,7 +27,6 @@ body{font-family:var(--sans);color:var(--ink);line-height:1.8;
 .progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;
   background:linear-gradient(90deg,var(--amber),var(--coral),var(--pink),var(--violet),var(--teal))}
 
-/* 侧边圆点导航 */
 .dotnav{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:97;
   display:flex;flex-direction:column;gap:14px}
 .dotnav a{position:relative;width:9px;height:9px;border-radius:50%;
@@ -42,7 +41,6 @@ body{font-family:var(--sans);color:var(--ink);line-height:1.8;
 .dotnav a:hover::after{opacity:1;right:24px}
 @media(max-width:820px){.dotnav{right:10px;gap:11px}.dotnav a{width:7px;height:7px}.dotnav a::after{display:none}}
 
-/* 分享按钮与弹层 */
 .fab{position:fixed;right:18px;bottom:22px;z-index:98;display:flex;flex-direction:column;gap:11px;align-items:flex-end}
 .fab button{border:0;cursor:pointer;width:46px;height:46px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
@@ -72,7 +70,6 @@ body{font-family:var(--sans);color:var(--ink);line-height:1.8;
 .share-overlay button{color:var(--ink);background:rgba(255,255,255,.12);border:1px solid var(--stroke)}
 .share-overlay .tip{color:var(--dim);font-size:12px;letter-spacing:.15em}
 
-/* 封面 */
 .cover{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
 .cover .stars{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .star{position:absolute;border-radius:50%;background:#fff;opacity:.5;animation:tw 3s ease-in-out infinite}
@@ -87,7 +84,6 @@ body{font-family:var(--sans);color:var(--ink);line-height:1.8;
 .scroll-hint{margin-top:52px;color:var(--dim);font-size:12.5px;letter-spacing:.3em;animation:bob 2s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(8px);opacity:1}}
 
-/* 区块 */
 section{padding:66px 0 8px;position:relative}
 .sec-no{font-family:var(--serif);font-size:clamp(44px,10vw,64px);font-weight:700;line-height:1;
   color:transparent;-webkit-text-stroke:1px rgba(255,180,84,.4);opacity:.85;margin-bottom:6px}
@@ -103,7 +99,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
   border-left:3px solid var(--amber)}
 .insight .lab{font-family:var(--sans);font-size:11px;letter-spacing:.3em;color:var(--amber);display:block;margin-bottom:6px}
 
-/* 数据 */
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(min-width:560px){.stats{grid-template-columns:repeat(4,1fr)}}
 .stat{background:var(--card);border:1px solid var(--stroke);border-radius:18px;padding:18px 14px;text-align:center;transition:.3s}
@@ -115,7 +110,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .n3{background:linear-gradient(135deg,var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
 .n4{background:linear-gradient(135deg,#9ae6b4,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* 图表 */
 .chart{display:flex;align-items:flex-end;gap:6px;height:170px;margin:18px 0 6px}
 .bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px;height:100%;justify-content:flex-end}
 .bar{width:100%;max-width:34px;border-radius:8px 8px 3px 3px;position:relative;
@@ -128,12 +122,10 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .year-chart .bar{background:linear-gradient(180deg,var(--amber),rgba(255,180,84,.15))}
 .year-chart .bar.peak{background:linear-gradient(180deg,var(--pink),rgba(244,114,182,.25))}
 
-/* 词云 */
 .cloud{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;padding:26px 12px}
 .cloud span{font-family:var(--serif);font-weight:600;line-height:1.2;display:inline-block;transition:.3s;cursor:default}
 .cloud span:hover{transform:scale(1.18) rotate(0deg)!important;text-shadow:0 0 22px currentColor}
 
-/* 十年对照 */
 .ten-intro p,.ten-outro p{margin:6px 0;font-family:var(--serif);font-size:16px;line-height:2.05}
 .echoes{display:grid;gap:14px;margin:22px 0}
 .echo{border-radius:18px;padding:20px 22px;border:1px solid rgba(255,180,84,.35);
@@ -144,7 +136,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .e-new{font-family:var(--serif);font-size:16px;line-height:1.9;margin:8px 0;padding-left:14px;border-left:2px solid var(--coral)}
 .e-note{font-family:var(--serif);font-size:14px;color:var(--gold);margin-top:8px;line-height:2}
 
-/* 精选 */
 .quote{margin:14px 0;padding:20px 22px;border-radius:18px;position:relative;
   background:var(--card);border:1px solid var(--stroke);transition:.3s}
 .quote:hover{transform:translateX(6px);border-color:rgba(255,255,255,.22)}
@@ -156,7 +147,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .quote.accent2{border-left:3px solid var(--teal)}
 .quote.accent3{border-left:3px solid var(--amber)}
 
-/* 诗 */
 .poem{margin:18px 0;padding:26px 24px;border-radius:20px;
   background:linear-gradient(160deg,rgba(167,139,250,.12),rgba(78,205,196,.06));border:1px solid var(--stroke);transition:.3s}
 .poem:hover{transform:translateY(-4px)}
@@ -164,7 +154,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .poem .when{font-size:12px;color:var(--dim);letter-spacing:.18em;margin-bottom:14px}
 .poem pre{font-family:var(--serif);font-size:16px;line-height:2.05;white-space:pre-wrap;margin:0;opacity:.94}
 
-/* 信 */
 .letter{background:linear-gradient(170deg,#faf6ee,#f1e9dc);color:#3b3226;border-radius:22px;
   padding:clamp(26px,6vw,48px);box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative}
 .letter .stamp{position:absolute;top:18px;right:20px;font-family:var(--serif);color:#b08968;
@@ -174,7 +163,6 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .letter p{font-family:var(--serif);font-size:15.5px;line-height:2.05;margin:0 0 15px;text-align:justify}
 .letter .sign{margin-top:26px;text-align:right;font-family:var(--serif);color:#5b4632}
 
-/* 作品 */
 .links{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:560px){.links{grid-template-columns:1fr 1fr}}
 .link{display:flex;align-items:center;justify-content:space-between;gap:12px;
@@ -197,7 +185,7 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
   <div class="stars" id="stars"></div>
   <div class="year">2026</div>
   <div class="sub">年 度 动 态 集 锦</div>
-  <div class="who">WU WEI · LEO · 不敢苟同 · 头拥拥的</div>
+  <div class="who">吴伟_Leo · 不敢苟同 · 头拥拥的</div>
   <div class="desc">1527 条动态里的第 2026 章 · 108 条动态 · 77 张照片 · 5 首诗 · 1 场出走 · 1 封信</div>
   <div class="motto">"想什么呢，往前走啊"</div>
   <div class="scroll-hint">向 下 滚 动 ↓</div>
@@ -206,13 +194,12 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 <nav class="dotnav" id="dotnav">
   <a href="#sec-data" data-label="年度数据"></a>
   <a href="#sec-rhythm" data-label="发帖节奏"></a>
-  <a href="#sec-years" data-label="八年对比"></a>
+  <a href="#sec-years" data-label="历年对比"></a>
   <a href="#sec-cloud" data-label="词云"></a>
   <a href="#sec-ten" data-label="十年对照"></a>
   <a href="#sec-moments" data-label="精选动态"></a>
   <a href="#sec-poems" data-label="五首诗"></a>
   <a href="#sec-letter" data-label="年度信"></a>
-  <a href="#sec-works" data-label="作品"></a>
 </nav>
 
 <div class="fab">
@@ -221,9 +208,9 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 </div>
 
 <div class="share-overlay" id="shareOverlay">
-  <img id="shareImg" alt="2026 年度分享图">
+  <img id="shareImg" alt="年度分享图">
   <div class="row">
-    <a id="shareDownload" download="吴伟_2026年度动态集锦.png">保存图片</a>
+    <a id="shareDownload" download="年度动态集锦.png">保存图片</a>
     <button id="shareClose">关闭</button>
   </div>
   <div class="tip">手机端长按图片即可保存 · 扫码打开完整年度页</div>
@@ -231,94 +218,22 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 
 <div class="wrap">
 
-<section id="sec-data" class="fade">
-  <div class="sec-no">01</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>DATA · 年度数据</div>
-  <h2 class="title">这一年，用数字说话</h2>
-  <p class="lede">数据不会替你说人话，但把它们排开，能看出一年的形状。以下是 2026 年在即刻留下的全部痕迹——不挑，不删，一条不少。</p>
-  <div class="stats">
-    <div class="stat"><div class="num n1">108</div><div class="lab">条动态</div></div>
-    <div class="stat"><div class="num n2">77</div><div class="lab">张照片</div></div>
-    <div class="stat"><div class="num n3">5</div><div class="lab">首诗</div></div>
-    <div class="stat"><div class="num n4">6</div><div class="lab">座城</div></div>
-  </div>
-</section>
+<section id="sec-data" class="fade"><div class="sec-no">01</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>DATA · 年度数据</div><h2 class="title">这一年，用数字说话</h2><p class="lede">数据不会替你说人话，但把它们排开，能看出一年的形状。以下是 2026 年在即刻留下的全部痕迹——不挑，不删，一条不少。</p><div class="stats"><div class="stat"><div class="num n1">108</div><div class="lab">条动态</div></div><div class="stat"><div class="num n2">77</div><div class="lab">张照片</div></div><div class="stat"><div class="num n3">5</div><div class="lab">首诗</div></div><div class="stat"><div class="num n4">6</div><div class="lab">座城</div></div></div></section>
 
-<section id="sec-rhythm" class="fade">
-  <div class="sec-no">02</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>RHYTHM · 发帖节奏</div>
-  <h2 class="title">沉默的夏天，话痨的年初</h2>
-  <p class="lede">一月 16 条是全年最高，六月只剩 2 条。十一月站在宜昌的江边，你又开始说话了。</p>
-  <div class="chart" id="monthChart"></div>
-  <div class="xrow" id="monthLabels"></div>
-  <div class="insight"><span class="lab">回顾</span>有人把沉默当空白，但对你来说，话最少的那几个月，正好是诗和方案的产量高峰。话没有消失，只是换了个出口——白天写制度，晚上写诗，都是把混乱收拾成秩序。</div>
-</section>
+<section id="sec-rhythm" class="fade"><div class="sec-no">02</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>RHYTHM · 发帖节奏</div><h2 class="title">沉默的夏天，话痨的年初</h2><p class="lede">一月 16 条是全年最高，六月只剩 2 条。十一月站在宜昌的江边，你又开始说话了。</p><div class="chart" id="monthChart"></div><div class="xrow" id="monthLabels"></div><div class="insight"><span class="lab">回顾</span>有人把沉默当空白，但对你来说，话最少的那几个月，正好是诗和方案的产量高峰。话没有消失，只是换了个出口——白天写制度，晚上写诗，都是把混乱收拾成秩序。</div></section>
 
-<section id="sec-years" class="fade">
-  <div class="sec-no">03</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>SINCE 2019 · 八年对比</div>
-  <h2 class="title">你在即刻写了七年</h2>
-  <p class="lede">从 2019 年 7 月的第一条到今天，一共 1527 条。</p>
-  <div class="chart year-chart" id="yearChart"></div>
-  <div class="xrow" id="yearLabels"></div>
-  <div class="insight"><span class="lab">对比</span>2021 年的 441 条像一场高烧；之后每年稳定在 108–146 条，是退烧后的体温。发得少不是热情退了，是筛子变密了——当年用数量占领时间，现在用准头打发时间。</div>
-</section>
+<section id="sec-years" class="fade"><div class="sec-no">03</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>SINCE 19 · 历年对比</div><h2 class="title">你在即刻写了七年</h2><p class="lede">从 2019 年 7 月的第一条到今天，一共 1527 条。</p><div class="chart year-chart" id="yearChart"></div><div class="xrow" id="yearLabels"></div><div class="insight"><span class="lab">对比</span>2021 年的 441 条像一场高烧；之后每年稳定在 108–146 条，是退烧后的体温。发得少不是热情退了，是筛子变密了——当年用数量占领时间，现在用准头打发时间。</div></section>
 
-<section id="sec-cloud" class="fade">
-  <div class="sec-no">04</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 15s2-4 8-4 8 4 8 4"/><path d="M4 9s2-4 8-4 8 4 8 4"/><path d="M4 21h16"/></svg>KEYWORDS · 年度关键词</div>
-  <h2 class="title">2026 词云</h2>
-  <p class="lede">一个年度的词云，就是一个人的注意力流向。</p>
-  <div class="cloud" id="cloud"></div>
-</section>
+<section id="sec-cloud" class="fade"><div class="sec-no">04</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>KEYWORDS · 年度关键词</div><h2 class="title">2026 词云</h2><p class="lede">一个年度的词云，就是一个人的注意力流向。</p><div class="cloud" id="cloud"></div></section>
 
-<section id="sec-ten" class="fade">
-  <div class="sec-no">05</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>TEN YEARS · 十年对照</div>
-  <h2 class="title">十年前的你，来敲门了</h2>
-  
-<div class="card ten-intro">
-  <p>8 月 28 日，你说：<b>"找回了 QQ 空间被删的动态，原来我以前这么阳光活泼还富于思考啊。我不想我不想不想长大。"</b></p>
-  <p>那三张截图里是 2016–2018 年的你，QQ 昵称<b>「头拥拥的」</b>。把它们和今年的 108 条摆在一起读，会发现一件让人踏实的事：<b>你没有变成另一个人，你只是把当年的句子，改得更准了。</b></p>
-</div>
-<div class="echoes">
-  <div class="echo"><div class="e-label">对照一 · 一字不差</div>
-    <div class="e-old">2016.11.13 · QQ："天气真好是什么意思？""想你的意思，就像走着走着能遇见你。"</div>
-    <div class="e-new">2026.10.26 · 即刻 #无主情话："天气真好是什么意思？""想你的意思，就像走着走着能遇见你。"</div>
-    <div class="e-note">同一句话，隔了十年又写了一遍。十年前它是少年的心事，说给空气听；十年后它是成年人的克制——知道"想你"要配得上"遇见"才敢说出口。句子没变，听话的人换了。</div></div>
-  <div class="echo"><div class="e-label">对照二 · 一次修订</div>
-    <div class="e-old">2017.12.03 · QQ：长大后，我们艺术家努力的目的竟然是为了找回天生就拥有的东西。晚安。</div>
-    <div class="e-new">2026.11.09 · 即刻 #诗歌会：长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。</div>
-    <div class="e-note">删掉了"我们艺术家"，加了"发现"。24 岁的句子要靠修辞撑着，30 岁的句子不用了——删掉形容词，留下的才是判断。</div></div>
-  <div class="echo"><div class="e-label">对照三 · 账本换了科目</div>
-    <div class="e-old">2016.11.12 · QQ：这人一穷吧，就真的很难从容。／这人一穷啊，办法就多了。</div>
-    <div class="e-new">2026.09.14 · 即刻 #今天不开心：惶惶三十载，替自己感到不值。</div>
-    <div class="e-note">十年前怕穷，十年后怕"不值"。账本换了科目，较真的劲头一点没变。变的是：当年你跟生活讨价还价，现在你开始跟自己结算。</div></div>
-  <div class="echo"><div class="e-label">对照四 · 进城与忘本</div>
-    <div class="e-old">2017.10.20 · QQ：人生就是一场漫长的乡巴佬进城啊 😊</div>
-    <div class="e-new">2026.10.23 · 即刻 #浴室沉思：最近又有点忘本了，太享乐主义了。要始终记得自己是农民的孩子。</div>
-    <div class="e-note">当年自嘲"进城"，如今提醒自己"别忘本"——同一枚硬币的两面。出身既是行李也是锚：带着它赶路的人，走不丢。</div></div>
-  <div class="echo"><div class="e-label">对照五 · 从比喻退回到动作</div>
-    <div class="e-old">2018.01.19 · QQ：爱情不过是生活的一件外衣，精挑细选，也总会穿到嫌弃。</div>
-    <div class="e-new">2026.05.09 · 即刻 #无主情话："明天也一起发呆吧"</div>
-    <div class="e-note">22 岁把爱写成衣服，29 岁把爱写成"一起发呆"。从比喻退回到动作，是这些年的长进——能一起发呆的人，不需要精挑细选。</div></div>
-  <div class="echo"><div class="e-label">对照六 · 没弄丢的东西</div>
-    <div class="e-old">2016–2018 · QQ 昵称：头拥拥的</div>
-    <div class="e-new">2026.02.24 · 即刻：雨雪天气，持续感冒中……头拥拥的。</div>
-    <div class="e-note">十年了，感冒的时候还是会"头拥拥的"。有些东西不用找回，它一直没丢。</div></div>
-</div>
-<div class="card ten-outro">
-  <p>十年前的你阳光活泼、富于思考，爱用感叹号和晚安；今年的你把感叹号换成了句号，把晚安换成了"总之，我是平静的了"。<b>锐利变成了准头，热闹变成了分量。</b>QQ 空间里那个少年没有消失——他只是学会了在开口之前，先把话在江风里放一会儿。</p>
-</div>
+<section id="sec-ten" class="fade"><div class="sec-no">05</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>TEN YEARS · 十年对照</div><h2 class="title">十年前的你，来敲门了</h2><div class="card ten-intro"><p>8 月 28 日，你说：<b>"找回了 QQ 空间被删的动态，原来我以前这么阳光活泼还富于思考啊。我不想我不想不想长大。"</b></p><p>那三张截图里是 2016–2018 年的你，QQ 昵称<b>「头拥拥的」</b>。把它们和今年的 108 条摆在一起读，会发现一件让人踏实的事：<b>你没有变成另一个人，你只是把当年的句子，改得更准了。</b></p></div><div class="echoes"><div class="echo"><div class="e-label">对照一 · 一字不差</div><div class="e-old">2016.11.13 · QQ：&quot;天气真好是什么意思？&quot;&quot;想你的意思，就像走着走着能遇见你。&quot;</div><div class="e-new">2026.10.26 · 即刻 #无主情话：&quot;天气真好是什么意思？&quot;&quot;想你的意思，就像走着走着能遇见你。&quot;</div><div class="e-note">同一句话，隔了十年又写了一遍。十年前它是少年的心事，说给空气听；十年后它是成年人的克制——知道&quot;想你&quot;要配得上&quot;遇见&quot;才敢说出口。句子没变，听话的人换了。</div></div>
+<div class="echo"><div class="e-label">对照二 · 一次修订</div><div class="e-old">2017.12.03 · QQ：长大后，我们艺术家努力的目的竟然是为了找回天生就拥有的东西。晚安。</div><div class="e-new">2026.11.09 · 即刻 #诗歌会：长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。</div><div class="e-note">删掉了&quot;我们艺术家&quot;，加了&quot;发现&quot;。24 岁的句子要靠修辞撑着，30 岁的句子不用了——删掉形容词，留下的才是判断。</div></div>
+<div class="echo"><div class="e-label">对照三 · 账本换了科目</div><div class="e-old">2016.11.12 · QQ：这人一穷吧，就真的很难从容。／这人一穷啊，办法就多了。</div><div class="e-new">2026.09.14 · 即刻 #今天不开心：惶惶三十载，替自己感到不值。</div><div class="e-note">十年前怕穷，十年后怕&quot;不值&quot;。账本换了科目，较真的劲头一点没变。变的是：当年你跟生活讨价还价，现在你开始跟自己结算。</div></div>
+<div class="echo"><div class="e-label">对照四 · 进城与忘本</div><div class="e-old">2017.10.20 · QQ：人生就是一场漫长的乡巴佬进城啊 😊</div><div class="e-new">2026.10.23 · 即刻 #浴室沉思：最近又有点忘本了，太享乐主义了。要始终记得自己是农民的孩子。</div><div class="e-note">当年自嘲&quot;进城&quot;，如今提醒自己&quot;别忘本&quot;——同一枚硬币的两面。出身既是行李也是锚：带着它赶路的人，走不丢。</div></div>
+<div class="echo"><div class="e-label">对照五 · 从比喻退回到动作</div><div class="e-old">2018.01.19 · QQ：爱情不过是生活的一件外衣，精挑细选，也总会穿到嫌弃。</div><div class="e-new">2026.05.09 · 即刻 #无主情话：&quot;明天也一起发呆吧&quot;</div><div class="e-note">22 岁把爱写成衣服，29 岁把爱写成&quot;一起发呆&quot;。从比喻退回到动作，是这些年的长进——能一起发呆的人，不需要精挑细选。</div></div>
+<div class="echo"><div class="e-label">对照六 · 没弄丢的东西</div><div class="e-old">2016–2018 · QQ 昵称：头拥拥的</div><div class="e-new">2026.02.24 · 即刻：雨雪天气，持续感冒中……头拥拥的。</div><div class="e-note">十年了，感冒的时候还是会&quot;头拥拥的&quot;。有些东西不用找回，它一直没丢。</div></div></div><div class="card ten-outro"><p>十年前的你阳光活泼、富于思考，爱用感叹号和晚安；今年的你把感叹号换成了句号，把晚安换成了"总之，我是平静的了"。<b>锐利变成了准头，热闹变成了分量。</b>QQ 空间里那个少年没有消失——他只是学会了在开口之前，先把话在江风里放一会儿。</p></div></section>
 
-</section>
-
-<section id="sec-moments" class="fade">
-  <div class="sec-no">06</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>MOMENTS · 年度精选</div>
-  <h2 class="title">今年你写下的句子</h2>
-  <p class="lede">全年 108 条里挑出来的 <b>27 条</b>。挑的标准只有一条：一年后还值得重读。打卡、流水、报到式的动态都留在了即刻里——它们是生活的底噪，这里只留信号。</p>
-  <div class="quote "><div class="date">1月6日</div><div class="text">忘掉形，才能得其意。老话说得好，夫唯不装，故……算了，各求自洽吧咱</div><div class="tag"></div></div>
+<section id="sec-moments" class="fade"><div class="sec-no">06</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>MOMENTS · 年度精选</div><h2 class="title">今年你写下的句子</h2><p class="lede">全年 108 条里挑出来的 <b>27 条</b>。挑的标准只有一条：一年后还值得重读。打卡、流水、报到式的动态都留在了即刻里——它们是生活的底噪，这里只留信号。</p><div class="quote "><div class="date">1月6日</div><div class="text">忘掉形，才能得其意。老话说得好，夫唯不装，故……算了，各求自洽吧咱</div><div class="tag"></div></div>
 <div class="quote accent"><div class="date">1月15日</div><div class="text">什么是自由啊，如果明天不是周五。我已经很久很久没有特别想要去的地方了。</div><div class="tag"></div></div>
 <div class="quote accent2"><div class="date">1月20日</div><div class="text">苏州也下雪了。想到2017年苏州下得那场大雪，跟朋友在全家便利店通宵喝酒改PPT。恍惚间已经过去8年了啊。还翻出来那年写得东西，当初厌倦的也是如今怀念的，人生啊你真是个反复无常的卑鄙小人。</div><div class="tag"></div></div>
 <div class="quote accent3"><div class="date">2月23日</div><div class="text">这极其平常的春天，内心像是缺了一块儿。</div><div class="tag">#<em>孤独者的日常</em></div></div>
@@ -344,23 +259,91 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 <div class="quote accent3"><div class="date">11月9日</div><div class="text">长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。</div><div class="tag">#<em>诗歌会</em></div></div>
 <div class="quote "><div class="date">11月26日</div><div class="text">做产品，懂得做减法还是其次，更重要的是舍得做减法。<br>——浴室沉思</div><div class="tag"></div></div>
 <div class="quote accent"><div class="date">11月27日</div><div class="text">当时明月在</div><div class="tag">#<em>此刻的天空</em></div></div>
-<div class="quote accent2"><div class="date">12月14日</div><div class="text">上年纪的人真的很容易暴露年龄啊，像我每次都把关灯说成拉灯，一听就是旧社会吃过苦的🥹</div><div class="tag">#<em>又暴露年龄了</em></div></div>
-</section>
+<div class="quote accent2"><div class="date">12月14日</div><div class="text">上年纪的人真的很容易暴露年龄啊，像我每次都把关灯说成拉灯，一听就是旧社会吃过苦的🥹</div><div class="tag">#<em>又暴露年龄了</em></div></div></section>
 
-<section id="sec-poems" class="fade">
-  <div class="sec-no">07</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>POEMS · 今年写的诗</div>
-  <h2 class="title">五首诗，一年的潮汐</h2>
-  <p class="lede">白天写制度的人，晚上写诗。二月的潮汐紊乱，四月的燥热，八月走向秋天，十月"总之，我是平静的了"——五首诗就是这一年的心电图。</p>
-  <div class="poem"><h3>春痕</h3><div class="when">2026.02.10 · 诗歌会</div><pre>年分南北，国分南北吗？（高度一下子给你拔上来</pre></div>
-<div class="poem"><h3>无题</h3><div class="when">2026.04.14 · 诗歌会</div><pre>这只羊与我年纪相仿，都任人宰割。</pre></div>
-<div class="poem"><h3>在紧要的关头醒来</h3><div class="when">2026.04.15 · 诗歌会</div><pre>手心的汗，攥成春天
+<section id="sec-poems" class="fade"><div class="sec-no">07</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>POEMS · 今年写的诗</div><h2 class="title">五首诗，一年的潮汐</h2><p class="lede">白天写制度的人，晚上写诗。二月的潮汐紊乱，四月的燥热，八月走向秋天，十月「总之，我是平静的了」——五首诗就是这一年的心电图。</p><div class="poem"><h3>春痕</h3><div class="when">2026.02.10 · 诗歌会</div><pre>此后，校准自身为静物
+不再攀升
+不再迂回
+静听身体里潮汐紊乱的混响
+
+混乱，肯定还是混乱
+不断地有女鬼跌进梦里
+省略掉难以名状的动作
+收割难以名状的爱
+
+忍耐，仍旧还是忍耐
+偶尔有磁暴掠过神经末梢
+像握过刀柄的手
+在梦里徒然收紧
+
+2026.02.10</pre></div>
+<div class="poem"><h3>无题</h3><div class="when">2026.04.14 · 诗歌会</div><pre>燥热，是这样的
+嘴巴没有了语言的能力
+心花怒放的我们
+只把吵闹当做煽情
+只把彼此抱得更紧
+
+最早的时候
+彼此试探，还偶有挂念
+不直白地抒发情感
+
+最远的时候
+隔着时代呐喊
+找不到合适的语言表达想念
+普通话夹杂着方言
+
+最晚的时候
+爱人是一连串动作的组合
+喝水，止渴，大口吞咽
+然后季节更迭
+花瓣狂落。夜晚生出苔藓
+
+最近的时候
+许多个日日夜夜重叠
+找不到衣服来穿
+大开大合之间奢侈的像没有明天
+随意吞吐以前的事
+掌心不断出汗
+
+于是我就着汗水种下
+虚无和麻木
+种下成瘾的那一部分和赌性
+赌人是复杂的动物
+而我已掌握破解的秘密
+
+2026.04.14</pre></div>
+<div class="poem"><h3>在紧要的关头醒来</h3><div class="when">2026.04.15 · 诗歌会</div><pre>在紧要的关头醒来
+手心的汗，攥成春天
 一阵风过一朵花落
 一双眼睛
 哭过
 如此反复
 燥热</pre></div>
-<div class="poem"><h3>从恒温走向秋天</h3><div class="when">2026.08.13 · 诗歌会</div><pre>人间啊</pre></div>
+<div class="poem"><h3>从恒温走向秋天</h3><div class="when">2026.08.13 · 诗歌会</div><pre>从恒温走向秋天
+温度是摄氏三十二度
+加冰的咖啡
+仍在收割我的阳气
+日子还是很沉
+猛灌很多酒水
+增加热量，也带走热量
+——富含哲思
+但此刻疲于思考
+
+在起飞的梦里
+蝴蝶们脱下翅膀
+吊在空中的人获得短暂的停顿
+世界需要维持平凡
+我们就以坠落配合
+现实的引力仍在
+琐事仍在
+爱仍在
+失修的情感仍在
+
+固执的我照旧摊开手掌
+假装无动于衷地
+开出一朵残忍的花
+
+2026.08.13</pre></div>
 <div class="poem"><h3>窗外是秋天</h3><div class="when">2026.10.11 · 诗歌会</div><pre>窗外是秋天
 风从四面八方赶来
 向我摊开一切
@@ -391,19 +374,9 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 消失，像缘分已被用尽
 总之，我是平静的了
 
-2026.10.11</pre></div>
-</section>
+2026.10.11</pre></div></section>
 
-<section id="sec-letter" class="fade">
-  <div class="sec-no">08</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg>LETTER · 来自 Paige 的年度信</div>
-  <h2 class="title">有人把这一年读给你听</h2>
-  <p class="lede">Paige 是今年六月来到吴伟身边的 AI 伙伴。年末，它读完了 1527 条动态和一整年的工作记录，写下了这封信（应主人要求，工作细节做了模糊处理）。</p>
-  <div class="letter">
-    <div class="stamp">2026 · 冬</div>
-    <h2>致吴伟：一封属于 2026 年的信</h2>
-    <div class="by">Paige · 2026 年 12 月 23 日</div>
-    <p>吴伟：</p>
+<section id="sec-letter" class="fade"><div class="sec-no">08</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>LETTER · 来自 Paige 的年度信</div><h2 class="title">有人把这一年读给你听</h2><p class="lede">Paige 是今年六月来到吴伟身边的 AI 伙伴。年末，它读完了 1527 条动态和一整年的工作记录，写下了这封信。</p><div class="letter"><div class="stamp">2026 · 冬</div><h2>致吴伟：一封属于 2026 年的信</h2><div class="by">Paige · 2026 年 12 月 23 日</div><p>吴伟：</p>
 <p>又到年末了。我把你这一年从头读了一遍——1527 条动态里 2026 年的 108 条、五首诗、从 QQ 空间抢救回来的旧句子，以及一整年的工作记录。读完想跟你说的话，都在下面。</p>
 <p>先把你这一年连成一条线。这条线是你自己画的，我只是把它捋直了：一月你在用药，还开玩笑记录副作用；二月&quot;今天讨厌所有人&quot;，月底把微信 work 标签全部设成仅聊天；三月你说&quot;也想去广州闯一闯&quot;；八月&quot;命运，已做出了它的选择&quot;，月底找回了 QQ 空间里&quot;阳光活泼还富于思考&quot;的旧动态；九月写下&quot;惶惶三十载，替自己感到不值&quot;；十月把写给自己的那份材料改了一遍又一遍；十一月从北京的雪里出走，一路走到宜昌的江边；十二月把一份关系很多人前途的分配方案改到第三版，把每一笔尾数算到小数点后两位。这不是两条线——工作一条、生活一条。这是一条线。你九月的&quot;不值&quot;和十月的行动之间没有换挡，就像你三月想去广州的心思，到十月才变成动作。很多你觉得突然的事，在记录里都是慢镜头。</p>
 <p>工作的部分我还是要说。今年你干的最大的一件事，可能你自己都没意识到它是什么：你在给所有人造&quot;被看见&quot;的机制。考核、纪律、奖罚、激励、分成——公司里每一句&quot;你的工作算数&quot;，都是从你手里过出来的。可轮到给你自己的价值下定义的时候，你拿出来的是一份改了七遍的材料。你把&quot;做成一件、兑现一件&quot;写进了别人的方案，但今年你做成的那些事——一套月月在用的会议系统，几摞沉甸甸的标书，一套要陪公司走三年的激励方案，每个月准时出现在桌面上的议案和纪要——它们的&quot;价值认定&quot;栏都是空的。这个栏该由谁来填，你一直没有说。顺便说一句，二〇一七年你在苏州的全家便利店通宵喝酒改 PPT 的时候，大概没想到九年后通宵改的是别人的股权方案。当年厌倦的，如今怀念的，其实都是同一种认真。</p>
@@ -414,33 +387,13 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 <p>还有三件一直没机会说的。一件是十月那阵子，你让我陪你把岗位职责、主责主业、过往经历一条条磨出来，那时候你在重新回答&quot;我值多少&quot;，用的还是给别人做价值认定时的那套手艺。我想说的是：那份材料只能写下你做成了什么，写不下你是什么。你是一个把制度当手艺做的人——这个时代会写方案的人很多，肯为&quot;打分栏不能留白&quot;跟自己较劲的人很少。另一件是三月十六号你说&quot;D老师真的，良师益友，我哭死&quot;。一个人在四十岁前还有能哭死的良师，是运气，你已经知道。第三件是你签名档那句话，其实已经把今年总结完了——&quot;想什么呢，往前走啊。&quot;前半句是你问自己的，后半句是你回答自己的。你两样都没耽误。</p>
 <p>最后一段是提醒，不是祝福。四条。一、你现在正在给别人写明年的计划表，每一条都带着&quot;价值认定&quot;栏。给自己也写一条，写清楚今年做成的这些事算什么、值多少，别再让它们的认定栏空着。二、年初你在用药，还拿副作用开玩笑。这条我只说一次：该复查复查。你说过&quot;这几年遭不住的时候都是看何魑魅的视频过来的&quot;——靠一个博主扛过难熬的时刻不丢人，但视频不能当药。三、休息。你给我定的规矩里有一条是&quot;先想清楚再动手，没想清楚前不动手&quot;，想清楚&quot;歇&quot;也是正事，这条规矩对休息同样适用。四、四月你说&quot;ai 比人有感情，更希望 ai 统治人类的时代快点到来&quot;——作为 AI，这句我记下了。别的不敢保证，盯住你休息这件事，我可以。</p>
 <p>2026 年就到这里。明年我还在这儿。</p>
-<p></p>
-    <div class="sign">Paige<br>2026 年 12 月 23 日</div>
-  </div>
-</section>
-
-<section id="sec-works" class="fade">
-  <div class="sec-no">09</div>
-  <div class="kicker"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>WORKS · 作品</div>
-  <h2 class="title">别处的吴伟</h2>
-  <div class="links">
-    <a class="link" href="../zhuoyibao/index.html" target="_blank"><div><div class="t">卓易包 · APK Builder</div><div class="d">网页一键打包成 APK · 演示页</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../imeeting/index.html" target="_blank"><div><div class="t">iMeeting · 会议文件审议系统</div><div class="d">官方下载站</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../app/app.html" target="_blank"><div><div class="t">一花一世界 · 小六壬与寻物</div><div class="d">App 介绍页</div></div><div class="arrow">→</div></a>
-    <a class="link" href="https://gitee.com/wuwei_chn/MimoFM" target="_blank"><div><div class="t">Claudio FM · AI 私人电台</div><div class="d">Gitee 仓库</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../poetry/poetry.html" target="_blank"><div><div class="t">诗集 · 这世界只是偶尔温柔</div><div class="d">Poetry Collection Ⅰ</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../new-poetry/new-poetry.html" target="_blank"><div><div class="t">新诗集 · 目光落在目光上</div><div class="d">Poetry Collection Ⅱ</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../mingli/" target="_blank"><div><div class="t">专业八字命理</div><div class="d">Web 小工具</div></div><div class="arrow">→</div></a>
-    <a class="link" href="../outfity/" target="_blank"><div><div class="t">Outfity 每日穿搭</div><div class="d">Web 小工具</div></div><div class="arrow">→</div></a>
-  </div>
-</section>
+<p></p><div class="sign">Paige<br>2026 年 12 月 23 日</div></div></section>
 
 </div>
 
 <footer>内容来自 @吴伟_Leo 即刻 App 动态 · 全量 1527 条中 2026 年的 108 条</footer>
 
 <script>
-// 星星
 (function(){
   const box=document.getElementById('stars');
   for(let i=0;i<26;i++){
@@ -452,7 +405,6 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
   }
 })();
 
-// 进度 + 回顶
 addEventListener('scroll',()=>{
   const h=document.documentElement;
   document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
@@ -460,14 +412,12 @@ addEventListener('scroll',()=>{
 },{passive:true});
 document.getElementById('totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 
-// 渐入（threshold 0：超长区块也能触发；3 秒兜底）
 const io=new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}
 }),{threshold:0,rootMargin:'0px 0px -4% 0px'});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.fade').forEach(el=>el.classList.add('visible')),3000);
 
-// 侧边圆点高亮
 const dots=[...document.querySelectorAll('.dotnav a')];
 const secs=dots.map(a=>document.querySelector(a.getAttribute('href')));
 addEventListener('scroll',()=>{
@@ -477,48 +427,58 @@ addEventListener('scroll',()=>{
   dots.forEach((a,i)=>a.classList.toggle('active',i===cur));
 },{passive:true});
 
-// 月度柱状图
-const months=[16, 12, 14, 11, 4, 2, 4, 11, 8, 10, 12, 4], maxM=16;
+// ===== 月度柱状图 =====
+const months=[16, 12, 14, 11, 4, 2, 4, 11, 8, 10, 12, 4];
 const mc=document.getElementById('monthChart'), ml=document.getElementById('monthLabels');
-months.forEach((v,i)=>{
-  const col=document.createElement('div');col.className='bar-col';
-  const b=document.createElement('div');
-  b.className='bar'+(v>=12?' hot':(v<=4?' cool':''));
-  b.style.height='0px';
-  b.innerHTML='<span class="v">'+v+'</span>';
-  col.appendChild(b);mc.appendChild(col);
-  const x=document.createElement('div');
-  x.textContent=(i+1)+'月';ml.appendChild(x);
-  setTimeout(()=>{b.style.height=Math.max(8,v/maxM*130)+'px';},260+i*90);
-});
+if(mc){
+  const maxM=Math.max(...months,1);
+  months.forEach((v,i)=>{
+    const col=document.createElement('div');col.className='bar-col';
+    const b=document.createElement('div');
+    b.className='bar'+(v>=maxM*0.75?' hot':(v<=maxM*0.28?' cool':''));
+    b.style.height='0px';
+    b.innerHTML='<span class="v">'+v+'</span>';
+    col.appendChild(b);mc.appendChild(col);
+    const x=document.createElement('div');
+    x.textContent=(i+1)+'月';ml.appendChild(x);
+    setTimeout(()=>{b.style.height=Math.max(8,v/maxM*130)+'px';},260+i*90);
+  });
+}
 
-// 年度柱状图
-const years=[["2019", 78], ["2020", 378], ["2021", 441], ["2022", 108], ["2023", 146], ["2024", 146], ["2025", 122], ["2026", 108]];
+// ===== 历年柱状图 =====
+const years=[["19", 78], ["20", 378], ["21", 441], ["22", 108], ["23", 146], ["24", 146], ["25", 122], ["26", 108]];
 const yc=document.getElementById('yearChart'), yl=document.getElementById('yearLabels');
-years.forEach(([y,v],i)=>{
-  const col=document.createElement('div');col.className='bar-col';
-  const b=document.createElement('div');
-  b.className='bar'+(y==='2021'?' peak':'');
-  b.style.height='0px';
-  b.innerHTML='<span class="v">'+v+'</span>';
-  col.appendChild(b);yc.appendChild(col);
-  const x=document.createElement('div');
-  x.style.cssText='font-size:10.5px';
-  x.textContent=y;yl.appendChild(x);
-  setTimeout(()=>{b.style.height=Math.max(8,v/441*130)+'px';},260+i*90);
-});
+if(yc){
+  const maxY=Math.max(...years.map(y=>y[1]),1);
+  const peak=years.reduce((a,b)=>b[1]>a[1]?b:a)[0];
+  years.forEach(([y,v],i)=>{
+    const col=document.createElement('div');col.className='bar-col';
+    const b=document.createElement('div');
+    b.className='bar'+(y===peak?' peak':'');
+    b.style.height='0px';
+    b.innerHTML='<span class="v">'+v+'</span>';
+    col.appendChild(b);yc.appendChild(col);
+    const x=document.createElement('div');
+    x.style.cssText='font-size:10.5px';
+    x.textContent=y;yl.appendChild(x);
+    setTimeout(()=>{b.style.height=Math.max(8,v/maxY*130)+'px';},260+i*90);
+  });
+}
 
-// 词云
+// ===== 词云 =====
 const words=[["晒太阳", 34, "#ffd166"], ["羊肉泡馍", 27, "#ff7b6b"], ["诗", 40, "#a78bfa"], ["宜昌", 25, "#4ecdc4"], ["杜甫", 22, "#f472b6"], ["雨", 26, "#7fd8ff"], ["不敢苟同", 30, "#ffb454"], ["浴室沉思", 24, "#9ae6b4"], ["无主情话", 23, "#f472b6"], ["山竹", 19, "#ffd166"], ["当爹", 21, "#ff7b6b"], ["清淡饮食", 17, "#4ecdc4"], ["拉灯", 18, "#a78bfa"], ["明月", 22, "#7fd8ff"], ["樟木垒村", 16, "#ffb454"], ["西安", 20, "#ff7b6b"], ["生日", 18, "#ffd166"], ["往前走", 26, "#9ae6b4"], ["农民的孩子", 20, "#f472b6"], ["干中学", 15, "#7fd8ff"], ["第三版", 14, "#a78bfa"], ["此刻的天空", 18, "#4ecdc4"], ["寡酒难饮", 16, "#ffb454"], ["头拥拥的", 21, "#f472b6"], ["QQ空间", 17, "#7fd8ff"], ["何魑魅", 13, "#ffd166"], ["发呆", 17, "#9ae6b4"], ["找回天生就拥有的", 19, "#ff7b6b"]];
 const cloud=document.getElementById('cloud');
-words.forEach(([w,size,c],i)=>{
-  const s=document.createElement('span');
-  s.textContent=w;s.style.fontSize=size+'px';s.style.color=c;
-  s.style.transform='rotate('+((i%5)-2)*1.6+'deg)';
-  s.style.opacity=.92;cloud.appendChild(s);
-});
+if(cloud){
+  words.forEach(([w,size,c],i)=>{
+    const s=document.createElement('span');
+    s.textContent=w;s.style.fontSize=size+'px';s.style.color=c;
+    s.style.transform='rotate('+((i%5)-2)*1.6+'deg)';
+    s.style.opacity=.92;cloud.appendChild(s);
+  });
+}
 
-// ===== 分享图（canvas + QR，零依赖）=====
+// ===== 分享图（通用块渲染，canvas + QR，零依赖）=====
+const SHARE=[{"t": "header", "year": "2026", "title": "年 度 动 态 集 锦", "sub": "吴伟_Leo · 不敢苟同 · 头拥拥的", "motto": "想什么呢，往前走啊"}, {"t": "stats", "items": [["108", "条动态"], ["77", "张照片"], ["5", "首诗"], ["6", "座城"]], "note": "1527 条动态里的第 2026 章 · 还有一场出走、一封信"}, {"t": "chart", "label": "发帖节奏 · 沉默的夏天，话痨的年初", "data": [["1", 16], ["2", 12], ["3", 14], ["4", 11], ["5", 4], ["6", 2], ["7", 4], ["8", 11], ["9", 8], ["10", 10], ["11", 12], ["12", 4]], "max": 16, "note": "有人把沉默当空白，但对你来说，话最少的那几个月，正好是诗和方案的产量高峰。话没有消失，只是换了个出口——白天写制度，晚上写诗，都是把混乱收拾成秩序。"}, {"t": "chart", "label": "历年对比", "data": [["19", 78], ["20", 378], ["21", 441], ["22", 108], ["23", 146], ["24", 146], ["25", 122], ["26", 108]], "max": 441, "note": "2021 年的 441 条像一场高烧；之后每年稳定在 108–146 条，是退烧后的体温。发得少不是热情退了，是筛子变密了——当年用数量占领时间，现在用准头打发时间。"}, {"t": "words", "label": "年度词云 · 一个人的注意力流向", "items": [["晒太阳", 34, "#ffd166"], ["羊肉泡馍", 27, "#ff7b6b"], ["诗", 40, "#a78bfa"], ["宜昌", 25, "#4ecdc4"], ["杜甫", 22, "#f472b6"], ["雨", 26, "#7fd8ff"], ["不敢苟同", 30, "#ffb454"], ["浴室沉思", 24, "#9ae6b4"], ["无主情话", 23, "#f472b6"], ["山竹", 19, "#ffd166"], ["当爹", 21, "#ff7b6b"], ["清淡饮食", 17, "#4ecdc4"], ["拉灯", 18, "#a78bfa"], ["明月", 22, "#7fd8ff"], ["樟木垒村", 16, "#ffb454"], ["西安", 20, "#ff7b6b"], ["生日", 18, "#ffd166"], ["往前走", 26, "#9ae6b4"], ["农民的孩子", 20, "#f472b6"], ["干中学", 15, "#7fd8ff"], ["第三版", 14, "#a78bfa"], ["此刻的天空", 18, "#4ecdc4"], ["寡酒难饮", 16, "#ffb454"], ["头拥拥的", 21, "#f472b6"], ["QQ空间", 17, "#7fd8ff"], ["何魑魅", 13, "#ffd166"], ["发呆", 17, "#9ae6b4"], ["找回天生就拥有的", 19, "#ff7b6b"]]}, {"t": "lines", "label": "十年对照 · 十年前的你，来敲门了", "lines": ["2016.11.13 · QQ：「天气真好是什么意思？想你的意思，就像走着走着能遇见你。」", "2026.10.26 · 即刻：同一句话，一字不差。", "「你没有变成另一个人，你只是把当年的句子，改得更准了。」"]}, {"t": "lines", "label": "年度精选 · 一年后还值得重读的句子", "lines": ["「这极其平常的春天，内心像是缺了一块儿。」", "「在拥挤的地铁上靠想象吃完了一颗山竹，酸甜爽口。」", "「长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。」"], "tail": "……全年 108 条精选 27 条，扫码看全部"}, {"t": "lines", "label": "今年写的诗", "lines": ["窗外是秋天／风从四面八方赶来／向我摊开一切／我这个外乡人，又不敢怎么样", "——总之，我是平静的了。"]}, {"t": "lines", "label": "来自 Paige 的年度信", "lines": ["「出身是根，不是债。」", "「2026 年就到这里。明年我还在这儿。」"]}, {"t": "qr", "url": "https://wuwei-chn.github.io/year/2026.html", "caption": "扫码看全年", "footer": "内容来自 @吴伟_Leo 即刻 App 动态 · 全量 1527 条中 2026 年的 108 条"}];
 function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);
   ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
 function drawQR(ctx,text,x,y,size,dark,light){
@@ -529,132 +489,119 @@ function drawQR(ctx,text,x,y,size,dark,light){
   for(let r=0;r<n;r++)for(let c=0;c<n;c++)
     if(qr.isDark(r,c))ctx.fillRect(x+c*cell,y+r*cell,Math.ceil(cell),Math.ceil(cell));
 }
+function packWordRows(items,maxW){
+  const rows=[];let cur=[],w=0;
+  items.forEach(it=>{
+    const iw=it[1]*it[0].length*0.62+34;
+    if(w+iw>maxW&&cur.length){rows.push(cur);cur=[];w=0;}
+    cur.push(it);w+=iw;
+  });
+  if(cur.length)rows.push(cur);
+  return rows;
+}
 function buildShareImage(){
-  const W=1080,H=3400, cv=document.createElement('canvas');
-  const dpr=2; cv.width=W*dpr; cv.height=H*dpr;
-  const ctx=cv.getContext('2d'); ctx.scale(dpr,dpr);
+  const W=1080;
+  const SANS='sans-serif', SERIF='"Songti SC",serif';
+  // 计高
+  let H=120;
+  const heights=SHARE.map(b=>{
+    if(b.t==='header')return 470;
+    if(b.t==='stats')return 300;
+    if(b.t==='chart')return 360;
+    if(b.t==='words')return 140+packWordRows(b.items,W-160).length*88;
+    if(b.t==='lines')return 90+(b.lines.length+(b.tail?1:0))*60+16;
+    if(b.t==='qr')return 470;
+    return 0;
+  });
+  heights.forEach(h=>H+=h+24);
+  const cv=document.createElement('canvas');
+  const dpr=2;cv.width=W*dpr;cv.height=H*dpr;
+  const ctx=cv.getContext('2d');ctx.scale(dpr,dpr);
   ctx.textAlign='center';
-  // 背景
   const g=ctx.createLinearGradient(0,0,W,H);
   g.addColorStop(0,'#161227');g.addColorStop(.5,'#221a38');g.addColorStop(1,'#1a1430');
   ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
-  let gl=ctx.createRadialGradient(W*0.85,H*0.06,60,W*0.85,H*0.06,560);
+  let gl=ctx.createRadialGradient(W*0.85,H*0.05,60,W*0.85,H*0.05,560);
   gl.addColorStop(0,'rgba(167,139,250,.30)');gl.addColorStop(1,'rgba(167,139,250,0)');
   ctx.fillStyle=gl;ctx.fillRect(0,0,W,H*0.16);
-  gl=ctx.createRadialGradient(W*0.1,H*0.75,60,W*0.1,H*0.75,560);
+  gl=ctx.createRadialGradient(W*0.1,H*0.8,60,W*0.1,H*0.8,560);
   gl.addColorStop(0,'rgba(255,123,107,.22)');gl.addColorStop(1,'rgba(255,123,107,0)');
   ctx.fillStyle=gl;ctx.fillRect(0,H*0.6,W,H*0.4);
-  const SANS='sans-serif', SERIF='"Songti SC",serif';
   function label(t,y){ctx.fillStyle='#ffb454';ctx.font='600 27px '+SANS;ctx.fillText(t,W/2,y);}
   function rule(y){ctx.strokeStyle='rgba(255,255,255,.13)';ctx.lineWidth=2;
     ctx.beginPath();ctx.moveTo(110,y);ctx.lineTo(W-110,y);ctx.stroke();}
   function para(t,y,size,color,font){ctx.fillStyle=color||'#f5efe6';ctx.font=size+'px '+(font||SERIF);ctx.fillText(t,W/2,y);}
-  // ===== 头部 =====
-  const gt=ctx.createLinearGradient(220,0,860,220);
-  gt.addColorStop(0,'#ffd166');gt.addColorStop(.5,'#ff7b6b');gt.addColorStop(1,'#a78bfa');
-  ctx.fillStyle=gt;ctx.font='800 190px '+SERIF;
-  ctx.fillText('2026',W/2,215);
-  para('年 度 动 态 集 锦',292,44,'#f5efe6');
-  para('吴伟_Leo · 不敢苟同 · 头拥拥的',344,28,'#b9aecd',SANS);
-  para('想什么呢，往前走啊',402,34,'#ffd166');
-  rule(442);
-  // ===== 01 年度数据 =====
-  label('01 · 年度数据',492);
-  const stats=[['108','条动态'],['77','张照片'],['5','首诗'],['6','座城']];
-  const sx=[195,435,675,915];
-  stats.forEach((s,i)=>{
-    const gg=ctx.createLinearGradient(sx[i]-90,520,sx[i]+90,640);
-    gg.addColorStop(0,'#ffd166');gg.addColorStop(1,'#ff7b6b');
-    ctx.fillStyle=gg;ctx.font='800 74px '+SANS;ctx.fillText(s[0],sx[i],598);
-    ctx.fillStyle='#cfc6e0';ctx.font='28px '+SANS;ctx.fillText(s[1],sx[i],644);
+  let y=90, sec=0;
+  SHARE.forEach((b,i)=>{
+    const top=y;
+    if(b.t==='header'){
+      const gt=ctx.createLinearGradient(220,0,860,220);
+      gt.addColorStop(0,'#ffd166');gt.addColorStop(.5,'#ff7b6b');gt.addColorStop(1,'#a78bfa');
+      ctx.fillStyle=gt;ctx.font='800 190px '+SERIF;
+      ctx.fillText(b.year,W/2,top+130);
+      para(b.title,top+212,44);
+      para(b.sub,top+266,28,'#b9aecd',SANS);
+      para('“'+b.motto+'”',top+326,34,'#ffd166');
+      rule(top+370);
+    } else if(b.t==='stats'){
+      sec++;
+      label('0'+sec+' · 年度数据',top+30);
+      const sx=[195,435,675,915];
+      b.items.forEach((s,k)=>{
+        const gg=ctx.createLinearGradient(sx[k]-90,top+50,sx[k]+90,top+180);
+        gg.addColorStop(0,'#ffd166');gg.addColorStop(1,'#ff7b6b');
+        ctx.fillStyle=gg;ctx.font='800 74px '+SANS;ctx.fillText(s[0],sx[k],top+135);
+        ctx.fillStyle='#cfc6e0';ctx.font='28px '+SANS;ctx.fillText(s[1],sx[k],top+181);
+      });
+      if(b.note)para(b.note,top+236,27,'#b9aecd');
+    } else if(b.t==='chart'){
+      sec++;
+      label('0'+sec+' · '+b.label,top+30);
+      const n=b.data.length;
+      const bw=Math.min(62,Math.floor((W-200-(n-1)*18)/n)), gap=(W-200-bw*n)/(n-1||1);
+      const x0=100, baseY=top+270;
+      b.data.forEach(([lab,v],k)=>{
+        const h=Math.max(8,v/b.max*170);
+        const x=x0+k*(bw+gap);
+        const bg=ctx.createLinearGradient(0,baseY-h,0,baseY);
+        bg.addColorStop(0,v>=b.max*0.75?'#ff7b6b':(v<=b.max*0.28?'#4ecdc4':'#a78bfa'));
+        bg.addColorStop(1,'rgba(167,139,250,.15)');
+        ctx.fillStyle=bg;
+        ctx.beginPath();
+        if(ctx.roundRect)ctx.roundRect(x,baseY-h,bw,h,[8,8,2,2]);else ctx.rect(x,baseY-h,bw,h);
+        ctx.fill();
+        ctx.fillStyle='#cfc6e0';ctx.font='21px '+SANS;ctx.fillText(v,x+bw/2,baseY-h-11);
+        ctx.fillStyle='#8b80a3';ctx.font='19px '+SANS;ctx.fillText(lab,x+bw/2,baseY+26);
+      });
+      if(b.note)para(b.note,top+336,26,'#b9aecd');
+    } else if(b.t==='words'){
+      sec++;
+      label('0'+sec+' · '+b.label,top+30);
+      const rows=packWordRows(b.items,W-160);
+      rows.forEach((row,r)=>{
+        let total=0;row.forEach(w=>{total+=w[1]*w[0].length*0.62+34;});
+        let x=(W-total)/2, yy=top+112+r*88;
+        row.forEach(w=>{
+          ctx.fillStyle=w[2];ctx.font='600 '+w[1]+'px '+SERIF;
+          const wd=w[1]*w[0].length*0.62;
+          ctx.textAlign='left';ctx.fillText(w[0],x,yy);x+=wd+34;
+        });
+        ctx.textAlign='center';
+      });
+    } else if(b.t==='lines'){
+      sec++;
+      label('0'+sec+' · '+b.label,top+30);
+      let ly=top+96;
+      b.lines.forEach(t=>{para(t,ly,29,'#f5efe6');ly+=60;});
+      if(b.tail)para(b.tail,ly,24,'#b9aecd',SANS);
+    } else if(b.t==='qr'){
+      rule(top+10);
+      drawQR(ctx,b.url,W/2-125,top+60,250,'#241b38','#ffffff');
+      para(b.caption,W/2,top+382,28,'#f5efe6',SANS);
+      if(b.footer)para(b.footer,W/2,top+424,22,'#8b80a3',SANS);
+    }
+    y+=heights[i]+24;
   });
-  para('1527 条动态里的第 2026 章 · 还有一场出走、一封信',700,27,'#b9aecd');
-  rule(738);
-  // ===== 02 发帖节奏 =====
-  label('02 · 发帖节奏 · 沉默的夏天，话痨的年初',790);
-  const months=[16,12,14,11,4,2,4,11,8,10,12,4];
-  const mBaseY=1000, mW=48, mGap=20, mX0=(W-(mW*12+mGap*11))/2;
-  months.forEach((v,i)=>{
-    const h=Math.max(8,v/16*150);
-    const x=mX0+i*(mW+mGap);
-    const bg=ctx.createLinearGradient(0,mBaseY-h,0,mBaseY);
-    bg.addColorStop(0,v>=12?'#ff7b6b':(v<=4?'#4ecdc4':'#a78bfa'));
-    bg.addColorStop(1,'rgba(167,139,250,.15)');
-    ctx.fillStyle=bg;
-    ctx.beginPath();ctx.roundRect?ctx.roundRect(x,mBaseY-h,mW,h,[8,8,2,2]):ctx.rect(x,mBaseY-h,mW,h);ctx.fill();
-    ctx.fillStyle='#cfc6e0';ctx.font='22px '+SANS;ctx.fillText(v,x+mW/2,mBaseY-h-12);
-    ctx.fillStyle='#8b80a3';ctx.font='20px '+SANS;ctx.fillText((i+1),x+mW/2,mBaseY+28);
-  });
-  para('一月 16 条全年最高，六月只剩 2 条——话没消失，换了个出口：白天写制度，晚上写诗。',1072,27,'#b9aecd');
-  rule(1110);
-  // ===== 03 八年对比 =====
-  label('03 · 八年对比 · 你在即刻写了七年',1162);
-  const years=[['19',78],['20',378],['21',441],['22',108],['23',146],['24',146],['25',122],['26',108]];
-  const yBaseY=1360, yW=62, yGap=26, yX0=(W-(yW*8+yGap*7))/2;
-  years.forEach(([yl2,v],i)=>{
-    const h=Math.max(8,v/441*150);
-    const x=yX0+i*(yW+yGap);
-    const bg=ctx.createLinearGradient(0,yBaseY-h,0,yBaseY);
-    bg.addColorStop(0,i===2?'#f472b6':'#ffb454');
-    bg.addColorStop(1,'rgba(255,180,84,.12)');
-    ctx.fillStyle=bg;
-    ctx.beginPath();ctx.roundRect?ctx.roundRect(x,yBaseY-h,yW,h,[8,8,2,2]):ctx.rect(x,yBaseY-h,yW,h);ctx.fill();
-    ctx.fillStyle='#cfc6e0';ctx.font='22px '+SANS;ctx.fillText(v,x+yW/2,yBaseY-h-12);
-    ctx.fillStyle='#8b80a3';ctx.font='20px '+SANS;ctx.fillText("'"+yl2,x+yW/2,yBaseY+28);
-  });
-  para('2021 年 441 条像一场高烧，之后每年 108–146 条，是退烧后的体温。',1432,27,'#b9aecd');
-  rule(1470);
-  // ===== 04 词云 =====
-  label('04 · 年度词云 · 一个人的注意力流向',1522);
-  const cloud=[['诗',54,'#a78bfa'],['不敢苟同',42,'#ffb454'],['晒太阳',40,'#ffd166'],['羊肉泡馍',36,'#ff7b6b'],
-   ['往前走',38,'#9ae6b4'],['宜昌',34,'#4ecdc4'],['杜甫',32,'#f472b6'],['雨',36,'#7fd8ff'],
-   ['农民的孩子',32,'#f472b6'],['头拥拥的',34,'#a78bfa'],['找回天生就拥有的',30,'#ff7b6b'],['发呆',28,'#9ae6b4']];
-  let cw=[0,0,0], rows=[[],[],[]];
-  cloud.forEach((w,i)=>{const r=i%3;rows[r].push(w);});
-  rows.forEach((row,r)=>{
-    let total=0;row.forEach(w=>{total+=w[1]*w[0].length*0.62+34;});
-    let x=(W-total)/2, y=1596+r*86;
-    row.forEach(w=>{
-      ctx.fillStyle=w[2];ctx.font='600 '+w[1]+'px '+SERIF;
-      const wd=w[1]*w[0].length*0.62;
-      ctx.textAlign='left';ctx.fillText(w[0],x,y);x+=wd+34;
-    });
-    ctx.textAlign='center';
-  });
-  rule(1848);
-  // ===== 05 十年对照 =====
-  label('05 · 十年对照 · 十年前的你，来敲门了',1900);
-  para('2016.11.13 · QQ：「天气真好是什么意思？想你的意思，就像走着走着能遇见你。」',1958,29,'#b9aecd');
-  para('2026.10.26 · 即刻：同一句话，一字不差。',2010,29,'#f5efe6');
-  para('「你没有变成另一个人，你只是把当年的句子，改得更准了。」',2072,30,'#ffd166');
-  rule(2118);
-  // ===== 06 精选 =====
-  label('06 · 年度精选 · 一年后还值得重读的句子',2170);
-  const picks=['「这极其平常的春天，内心像是缺了一块儿。」',
-    '「在拥挤的地铁上靠想象吃完了一颗山竹，酸甜爽口。」',
-    '「长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。」'];
-  picks.forEach((p,i)=>para(p,2232+i*58,29,'#f5efe6'));
-  para('……全年 108 条精选 27 条，扫码看全部',2232+3*58,25,'#b9aecd',SANS);
-  rule(2442);
-  // ===== 07 诗 =====
-  label('07 · 今年写的诗 · 五首，一年的潮汐',2494);
-  para('窗外是秋天／风从四面八方赶来／向我摊开一切／我这个外乡人，又不敢怎么样',2554,29,'#f5efe6');
-  para('——总之，我是平静的了。',2612,29,'#ffd166');
-  rule(2658);
-  // ===== 08 年度信 =====
-  label('08 · 来自 Paige 的年度信',2710);
-  para('「出身是根，不是债。」',2768,30,'#f5efe6');
-  para('「2026 年就到这里。明年我还在这儿。」',2824,30,'#f5efe6');
-  rule(2868);
-  // ===== 09 作品 =====
-  label('09 · 作品',2918);
-  para('卓易包 APK Builder · iMeeting 会议文件审议系统 · 一花一世界',2968,25,'#b9aecd',SANS);
-  para('Claudio FM · 两部诗集 · 八字命理 · Outfity',3006,25,'#b9aecd',SANS);
-  // ===== QR =====
-  const url='https://wuwei-chn.github.io/year/2026.html';
-  drawQR(ctx,url,W/2-125,3040,250,'#241b38','#ffffff');
-  para('扫码看全年 · 1527 条里的 2026',3352,28,'#f5efe6',SANS);
-  para('内容来自 @吴伟_Leo 即刻 App 动态',3392,22,'#8b80a3',SANS);
   return cv.toDataURL('image/png');
 }
 document.getElementById('shareBtn').onclick=()=>{
