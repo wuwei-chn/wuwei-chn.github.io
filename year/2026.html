@@ -147,6 +147,16 @@ h2.title{font-family:var(--serif);font-size:clamp(25px,6vw,36px);line-height:1.3
 .quote.accent2{border-left:3px solid var(--teal)}
 .quote.accent3{border-left:3px solid var(--amber)}
 
+/* 另一面 */
+.otherside{margin-top:30px}
+.os-chips{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+@media(min-width:560px){.os-chips{grid-template-columns:1fr 1fr}}
+.os-chip{border:1px dashed rgba(255,255,255,.22);border-radius:14px;padding:12px 15px;
+  font-family:var(--serif);font-size:13.5px;line-height:1.85;color:var(--dim);transition:.3s}
+.os-chip:hover{transform:translateY(-3px);border-color:rgba(255,180,84,.5);color:var(--ink)}
+.os-chip .os-date{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.22em;
+  color:var(--amber);opacity:.85;margin-bottom:4px}
+
 .poem{margin:18px 0;padding:26px 24px;border-radius:20px;
   background:linear-gradient(160deg,rgba(167,139,250,.12),rgba(78,205,196,.06));border:1px solid var(--stroke);transition:.3s}
 .poem:hover{transform:translateY(-4px)}
@@ -271,7 +281,19 @@ footer{padding:70px 0 56px;text-align:center;color:var(--dim);font-size:12.5px;l
 <div class="quote accent3"><div class="date">11月9日</div><div class="text">长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。</div><div class="tag">#<em>诗歌会</em></div></div>
 <div class="quote "><div class="date">11月26日</div><div class="text">做产品，懂得做减法还是其次，更重要的是舍得做减法。<br>——浴室沉思</div><div class="tag"></div></div>
 <div class="quote accent"><div class="date">11月27日</div><div class="text">当时明月在</div><div class="tag">#<em>此刻的天空</em></div></div>
-<div class="quote accent2"><div class="date">12月14日</div><div class="text">上年纪的人真的很容易暴露年龄啊，像我每次都把关灯说成拉灯，一听就是旧社会吃过苦的🥹</div><div class="tag">#<em>又暴露年龄了</em></div></div></section>
+<div class="quote accent2"><div class="date">12月14日</div><div class="text">上年纪的人真的很容易暴露年龄啊，像我每次都把关灯说成拉灯，一听就是旧社会吃过苦的🥹</div><div class="tag">#<em>又暴露年龄了</em></div></div><div class="otherside"><div class="insight"><span class="lab">另一面 · 底噪也动听</span>如果只看上面这 39 条，你会以为这是个一年到头都在沉思的人。其实不是——严肃是他，胡闹也是他。这些「底噪」没有进精选，不是不重要：正因为旁边有人插科打诨，那些沉思的句子才立得住。一个完整的人，得既能站在江边问「我们拥有同样颜色的悲伤吗」，也能在生日那天说「最近好多过生日的啊，我也过一个」。</div><div class="os-chips"><div class="os-chip"><span class="os-date">01月11日</span>原来19岁的人也想回到18岁啊</div>
+<div class="os-chip"><span class="os-date">01月12日</span>最近每晚都做春梦，推测跟用得药有关。（有点喜欢这种副作用🌚）</div>
+<div class="os-chip"><span class="os-date">01月26日</span>节前最后一坤周了，好像掉入了黑域，时间流淌得贼慢。</div>
+<div class="os-chip"><span class="os-date">02月10日</span>年分南北，国分南北吗？（高度一下子给你拔上来）</div>
+<div class="os-chip"><span class="os-date">03月05日</span>雪下到惊蛰，真没法共情。</div>
+<div class="os-chip"><span class="os-date">04月02日</span>刚才擦più的时候卷纸掉在了地上，在捡起来的时候说了一句「别闹」……</div>
+<div class="os-chip"><span class="os-date">04月23日</span>好好好，干中学</div>
+<div class="os-chip"><span class="os-date">08月17日</span>给业内带来震撼，给博主带来素材，给同质化的互联网带来清奇，给浙江人带来生意……现在大家应该能看到《牛来》的第二层了。🫣</div>
+<div class="os-chip"><span class="os-date">10月09日</span>一个人待久了偶尔自言自语冒出经典台词，弯腰捡东西时嘴比脑子快：想必这是康家姨母吧…</div>
+<div class="os-chip"><span class="os-date">11月05日</span>夏日已尽，想起来在镇江还淋过一场雪</div>
+<div class="os-chip"><span class="os-date">11月07日</span>好大的雨啊，庆祝什么呢</div>
+<div class="os-chip"><span class="os-date">12月03日</span>额要狠狠滴咥一碗羊肉泡馍，吃滴美美滴，一哈把人活了，一哈把福享了。</div>
+<div class="os-chip"><span class="os-date">12月13日</span>最近好多过生日的啊，我也过一个~🥳</div></div></div></section>
 
 <section id="sec-poems" class="fade"><div class="sec-no">07</div><div class="kicker"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>POEMS · 今年写的诗</div><h2 class="title">五首诗，一年的潮汐</h2><p class="lede">白天写制度的人，晚上写诗。二月的潮汐紊乱，四月的燥热，八月走向秋天，十月「总之，我是平静的了」——五首诗就是这一年的心电图。</p><div class="poem"><h3>春痕</h3><div class="when">2026.02.10 · 诗歌会</div><pre>此后，校准自身为静物
 不再攀升
@@ -490,7 +512,7 @@ if(cloud){
 }
 
 // ===== 分享图（通用块渲染，canvas + QR，零依赖）=====
-const SHARE=[{"t": "header", "year": "2026", "title": "年 度 动 态 集 锦", "sub": "吴伟_Leo · 不敢苟同 · 头拥拥的", "motto": "想什么呢，往前走啊"}, {"t": "stats", "items": [["108", "条动态"], ["77", "张照片"], ["5", "首诗"], ["6", "座城"]], "note": "1527 条动态里的第 2026 章 · 还有一场出走、一封信"}, {"t": "chart", "label": "发帖节奏 · 沉默的夏天，话痨的年初", "data": [["1", 16], ["2", 12], ["3", 14], ["4", 11], ["5", 4], ["6", 2], ["7", 4], ["8", 11], ["9", 8], ["10", 10], ["11", 12], ["12", 4]], "max": 16, "note": "有人把沉默当空白，但对你来说，话最少的那几个月，正好是诗和方案的产量高峰。话没有消失，只是换了个出口——白天写制度，晚上写诗，都是把混乱收拾成秩序。"}, {"t": "chart", "label": "历年对比", "data": [["19", 78], ["20", 378], ["21", 441], ["22", 108], ["23", 146], ["24", 146], ["25", 122], ["26", 108]], "max": 441, "note": "2021 年的 441 条像一场高烧；之后每年稳定在 108–146 条，是退烧后的体温。发得少不是热情退了，是筛子变密了——当年用数量占领时间，现在用准头打发时间。"}, {"t": "words", "label": "年度词云 · 一个人的注意力流向", "items": [["晒太阳", 34, "#ffd166"], ["羊肉泡馍", 27, "#ff7b6b"], ["诗", 40, "#a78bfa"], ["宜昌", 25, "#4ecdc4"], ["杜甫", 22, "#f472b6"], ["雨", 26, "#7fd8ff"], ["不敢苟同", 30, "#ffb454"], ["浴室沉思", 24, "#9ae6b4"], ["无主情话", 23, "#f472b6"], ["山竹", 19, "#ffd166"], ["当爹", 21, "#ff7b6b"], ["清淡饮食", 17, "#4ecdc4"], ["拉灯", 18, "#a78bfa"], ["明月", 22, "#7fd8ff"], ["樟木垒村", 16, "#ffb454"], ["西安", 20, "#ff7b6b"], ["生日", 18, "#ffd166"], ["往前走", 26, "#9ae6b4"], ["农民的孩子", 20, "#f472b6"], ["干中学", 15, "#7fd8ff"], ["第三版", 14, "#a78bfa"], ["此刻的天空", 18, "#4ecdc4"], ["寡酒难饮", 16, "#ffb454"], ["头拥拥的", 21, "#f472b6"], ["QQ空间", 17, "#7fd8ff"], ["何魑魅", 13, "#ffd166"], ["发呆", 17, "#9ae6b4"], ["找回天生就拥有的", 19, "#ff7b6b"]]}, {"t": "lines", "label": "十年对照 · 十年前的你，来敲门了", "lines": ["2016.11.13 · QQ：「天气真好是什么意思？想你的意思，就像走着走着能遇见你。」", "2026.10.26 · 即刻：同一句话，一字不差。", "「你没有变成另一个人，你只是把当年的句子，改得更准了。」"]}, {"t": "lines", "label": "年度精选 · 一年后还值得重读的句子", "lines": ["「这极其平常的春天，内心像是缺了一块儿。」", "「在拥挤的地铁上靠想象吃完了一颗山竹，酸甜爽口。」", "「长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。」"], "tail": "……全年 108 条精选 39 条，扫码看全部"}, {"t": "lines", "label": "今年写的诗", "lines": ["窗外是秋天／风从四面八方赶来／向我摊开一切／我这个外乡人，又不敢怎么样", "——总之，我是平静的了。"]}, {"t": "lines", "label": "来自 Paige 的年度信", "lines": ["「出身是根，不是债。」", "「2026 年就到这里。明年我还在这儿。」"]}, {"t": "qr", "url": "https://wuwei-chn.github.io/year/2026.html", "caption": "扫码看全年", "footer": "内容来自 @吴伟_Leo 即刻 App 动态 · 全量 1527 条中 2026 年的 108 条"}];
+const SHARE=[{"t": "header", "year": "2026", "title": "年 度 动 态 集 锦", "sub": "吴伟_Leo · 不敢苟同 · 头拥拥的", "motto": "想什么呢，往前走啊"}, {"t": "stats", "items": [["108", "条动态"], ["77", "张照片"], ["5", "首诗"], ["6", "座城"]], "note": "1527 条动态里的第 2026 章 · 还有一场出走、一封信"}, {"t": "chart", "label": "发帖节奏 · 沉默的夏天，话痨的年初", "data": [["1", 16], ["2", 12], ["3", 14], ["4", 11], ["5", 4], ["6", 2], ["7", 4], ["8", 11], ["9", 8], ["10", 10], ["11", 12], ["12", 4]], "max": 16, "note": "有人把沉默当空白，但对你来说，话最少的那几个月，正好是诗和方案的产量高峰。话没有消失，只是换了个出口——白天写制度，晚上写诗，都是把混乱收拾成秩序。"}, {"t": "chart", "label": "历年对比", "data": [["19", 78], ["20", 378], ["21", 441], ["22", 108], ["23", 146], ["24", 146], ["25", 122], ["26", 108]], "max": 441, "note": "2021 年的 441 条像一场高烧；之后每年稳定在 108–146 条，是退烧后的体温。发得少不是热情退了，是筛子变密了——当年用数量占领时间，现在用准头打发时间。"}, {"t": "words", "label": "年度词云 · 一个人的注意力流向", "items": [["晒太阳", 34, "#ffd166"], ["羊肉泡馍", 27, "#ff7b6b"], ["诗", 40, "#a78bfa"], ["宜昌", 25, "#4ecdc4"], ["杜甫", 22, "#f472b6"], ["雨", 26, "#7fd8ff"], ["不敢苟同", 30, "#ffb454"], ["浴室沉思", 24, "#9ae6b4"], ["无主情话", 23, "#f472b6"], ["山竹", 19, "#ffd166"], ["当爹", 21, "#ff7b6b"], ["清淡饮食", 17, "#4ecdc4"], ["拉灯", 18, "#a78bfa"], ["明月", 22, "#7fd8ff"], ["樟木垒村", 16, "#ffb454"], ["西安", 20, "#ff7b6b"], ["生日", 18, "#ffd166"], ["往前走", 26, "#9ae6b4"], ["农民的孩子", 20, "#f472b6"], ["干中学", 15, "#7fd8ff"], ["第三版", 14, "#a78bfa"], ["此刻的天空", 18, "#4ecdc4"], ["寡酒难饮", 16, "#ffb454"], ["头拥拥的", 21, "#f472b6"], ["QQ空间", 17, "#7fd8ff"], ["何魑魅", 13, "#ffd166"], ["发呆", 17, "#9ae6b4"], ["找回天生就拥有的", 19, "#ff7b6b"]]}, {"t": "lines", "label": "十年对照 · 十年前的你，来敲门了", "lines": ["2016.11.13 · QQ：「天气真好是什么意思？想你的意思，就像走着走着能遇见你。」", "2026.10.26 · 即刻：同一句话，一字不差。", "「你没有变成另一个人，你只是把当年的句子，改得更准了。」"]}, {"t": "lines", "label": "年度精选 · 一年后还值得重读的句子", "lines": ["「这极其平常的春天，内心像是缺了一块儿。」", "「在拥挤的地铁上靠想象吃完了一颗山竹，酸甜爽口。」", "「长大后发现，我们努力的目的竟然是为了找回天生就拥有的东西。」"], "tail": "……全年 108 条精选 39 条，扫码看全部"}, {"t": "lines", "label": "另一面 · 底噪也动听", "lines": ["「雪下到惊蛰，真没法共情。」", "「好好好，干中学。」", "「想必这是康家姨母吧…」", "「最近好多过生日的啊，我也过一个~🥳」"]}, {"t": "lines", "label": "今年写的诗", "lines": ["窗外是秋天／风从四面八方赶来／向我摊开一切／我这个外乡人，又不敢怎么样", "——总之，我是平静的了。"]}, {"t": "lines", "label": "来自 Paige 的年度信", "lines": ["「出身是根，不是债。」", "「2026 年就到这里。明年我还在这儿。」"]}, {"t": "qr", "url": "https://wuwei-chn.github.io/year/2026.html", "caption": "扫码看全年", "footer": "内容来自 @吴伟_Leo 即刻 App 动态 · 全量 1527 条中 2026 年的 108 条"}];
 function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);
   ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
 function drawQR(ctx,text,x,y,size,dark,light){
